@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year, My Love ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #160c2c, #542044, #a34d67);
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 50px 20px;
+  max-width: 650px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 42px;
+  margin: 25px 0;
+  color: #ffd6e5;
+}
+
+h2 {
+  margin: 30px 0 15px;
+  color: #ffcedf;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin: 15px 0;
+}
+
+.heart {
+  font-size: 55px;
+  animation: beat 1s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+
+button {
+  background: #ffb6c9;
+  color: #54152d;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 25px;
+  font-size: 17px;
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+button:hover {
+  background: white;
+}
+
+.card {
+  background: rgba(255,255,255,0.12);
+  padding: 25px;
+  margin: 25px 0;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.hidden {
+  display: none;
+}
+
+.gallery {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 160px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+footer {
+  margin-top: 40px;
+  color: #ffd6e5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="heart">❤️</div>
+
+<h1>Happy New Year, My Love</h1>
+
+<p>✨ HAPPY NEW YEAR 2027 ✨</p>
+
+<div class="card">
+<h2>A Little Surprise For You 🐹</h2>
+<p>Every year is special, but a year with you is even more beautiful.</p>
+
+<button onclick="showSurprise()">
+Tap for your surprise 💌
+</button>
+
+<div id="surprise" class="hidden">
+<h2>You are my favourite person! ❤️</h2>
+<p>
+No matter what this year brings,
+I hope we continue to smile,
+laugh and create beautiful memories together.
+</p>
+🌹
+</div>
+</div>
+
+<div class="card">
+<h2>My New Year Wishes For You 💐</h2>
+<p>
+May 2027 bring you endless happiness,
+beautiful moments, success and peace.
+</p>
+
+<p>
+Never stop smiling.
+You deserve all the wonderful things
+this world has to offer.
+</p>
+
+<p>
+And I hope I get to be part
+of your beautiful journey. ❤️
+</p>
+</div>
+
+<div class="card">
+<h2>Our Little Gallery 📸</h2>
+<p>Add your favourite pictures here.</p>
+
+<div class="gallery">
+<img src="https://placehold.co/160x180/f5c5d6/76294b?text=Our+Memory" alt="Memory 1">
+<img src="https://placehold.co/160x180/e9b7d0/76294b?text=Beautiful+Day" alt="Memory 2">
+</div>
+</div>
+
+<div class="card">
+<h2>One More Surprise 🌹</h2>
+
+<button onclick="finalSurprise()">
+Open your final surprise ❤️
+</button>
+
+<div id="final" class="hidden">
+<h1>YOU ARE SPECIAL! ❤️</h1>
+
+<p>
+Hello, 2027. I'm so glad I get to begin
+this year with you in my heart.
+</p>
+
+<p>
+Here's to another year of us,
+and choosing each other.
+</p>
+
+<h2>Happy New Year, Dear! 💕</h2>
+</div>
+</div>
+
+<footer>
+Made with ❤️ just for you.
+<br>
+Welcome 2027 ✨
+</footer>
+
+</div>
+
+<script>
+function showSurprise() {
+  document.getElementById("surprise").style.display = "block";
+}
+
+function finalSurprise() {
+  document.getElementById("final").style.display = "block";
+}
+</script>
+
+</body>
+</html>
